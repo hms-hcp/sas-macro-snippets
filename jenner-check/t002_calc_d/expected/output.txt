@@ -1,0 +1,8 @@
+
+ city_a       city_b   distance_miles
+-------  -----------  ---------------
+Boston   New York      190.2078956559
+Boston   Boston                     0
+Chicago  Los Angeles  1742.3153225288
+Seattle  Miami        2731.6196869197
+

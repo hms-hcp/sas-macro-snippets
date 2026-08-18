@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-08-18T05:46:09.015159+00:00",
+  "_captured_run_id": "r_9c2647b8d9f343bab711d7b8ce03ee76",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "The Data Set sashelp.class contains 19",
+    "n_obs macro variable = 19"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

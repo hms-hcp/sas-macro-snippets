@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_qdequote",
+  "source_file": "Function/qdequote.sas",
+  "source_blob_sha": "1329cdf584175622c3d0b484f2958ced53a82119",
+  "source_commit": "f255a716c35a9f406bbe6a03316272444ef41f39",
+  "notes": "qdequote (Roland Rashleigh-Berry) strips a single layer of matching front/end quotes from a macro string, returning a macro-quoted result. Macro body is unmodified; the caller builds single-quoted, double-quoted, and unquoted sample strings via QUOTE()/call symputx (rather than literal %str(%'...%') source text) and calls %unquote(%qdequote(...)) on each, matching the macro's own documented usage pattern."
+}

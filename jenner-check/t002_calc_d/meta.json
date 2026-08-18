@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_calc_d",
+  "source_file": "Function/calc_d.sas",
+  "source_blob_sha": "cb2073673b24807634792cb8e56f3e4953e6724f",
+  "source_commit": "f255a716c35a9f406bbe6a03316272444ef41f39",
+  "notes": "calc_d computes great-circle distance (meters and miles) between two lat/long points. Macro body is unmodified; added a caller with 4 city pairs (including a zero-distance case) to exercise it, since the repo ships the macro definition only, with no caller in the codebase."
+}

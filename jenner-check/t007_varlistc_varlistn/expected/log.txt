@@ -1,0 +1,3 @@
+NOTE: character variables in sashelp.class -> Name Sex
+NOTE: numeric variables in sashelp.class -> Age Height Weight
+NOTE: Option OBS changed to 100.

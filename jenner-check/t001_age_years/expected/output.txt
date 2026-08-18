@@ -1,0 +1,9 @@
+
+ name        dob       asof  age
+-----  ---------  ---------  ---
+Alice  15JAN2008  28NOV2025   17
+Bob    04JAN2009  28NOV2025   16
+Carol  28NOV1999  28NOV2025   26
+Dave   29NOV2007  28NOV2025   17
+Eve    01DEC2010  28NOV2025   14
+
