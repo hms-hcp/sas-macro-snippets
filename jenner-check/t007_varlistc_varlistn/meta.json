@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_varlistc_varlistn",
+  "source_file": "Data wrangling/varlistc.sas, Data wrangling/varlistn.sas",
+  "source_blob_sha": "varlistc=0bce3a8f67e58372e920a4f5d937af8098d30774 varlistn=5e3aebfb2aca3b60d2cabeb34fadb4da8c2724f8",
+  "source_commit": "f255a716c35a9f406bbe6a03316272444ef41f39",
+  "notes": "varlistc/varlistn (Roland Rashleigh-Berry) return the character/numeric variable lists of a dataset via sysfunc(open/attrn/vartype/varname/close). Macro bodies are unmodified; added a caller against sashelp.class, since the repo ships the macro definitions only, with no caller in the codebase."
+}

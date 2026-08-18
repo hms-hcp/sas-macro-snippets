@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-18T05:46:09.015405+00:00",
+  "_captured_run_id": "r_0de4eb7870d44e0cb48f179415ffed3a",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: single-quoted input 'hello world' dequoted -> 'hello world'",
+    "NOTE: double-quoted input \"quoted phrase\" dequoted -> quoted phrase",
+    "NOTE: unquoted input no_quotes_here dequoted -> no_quotes_here"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

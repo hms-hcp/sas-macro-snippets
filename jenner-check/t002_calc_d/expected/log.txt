@@ -1,0 +1,13 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA pairs
+
+NOTE: Processing inline DATALINES (4 lines)
+
+NOTE: Read 4 rows from DATALINES.
+NOTE: Wrote pairs (4 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=pairs
+
+NOTE: PROC PRINT completed: 4 observations printed, 3 variables

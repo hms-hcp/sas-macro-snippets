@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_count_n",
+  "source_file": "Data wrangling/count_n.sas",
+  "source_blob_sha": "396c10a7f809012ab3a32785e0206a1aad1a1900",
+  "source_commit": "f255a716c35a9f406bbe6a03316272444ef41f39",
+  "notes": "count_n computes observation count via a data _null_ step and call symput, publishing a global &n_obs. Macro body is unmodified; added a caller against sashelp.class, since the repo ships the macro definition only, with no caller in the codebase."
+}

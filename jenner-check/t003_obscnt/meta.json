@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_obscnt",
+  "source_file": "Data wrangling/obscnt.sas",
+  "source_blob_sha": "67855c440d25c1eaab5c8f905303ab3b714a04a7",
+  "source_commit": "f255a716c35a9f406bbe6a03316272444ef41f39",
+  "notes": "obscnt returns the observation count of a dataset via sysfunc(open/attrn/close). Macro body is unmodified; the call mirrors the example already documented in the macro's own header comment, swapped from a synthetic 'test' dataset to sashelp.class so it runs standalone."
+}
